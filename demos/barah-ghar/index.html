@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Barah Ghar, Vedic readings by Ira (demo site)</title>
+<meta name="description" content="Demo booking site for an astrologer, made by Redraft Studio.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<p class="demo">Demo by Redraft Studio. Ira is fictional and nothing here is charged or sent.</p>
+
+<header class="hero">
+  <nav aria-label="Main"><a class="brand" href="#top" lang="hi">बारह घर</a><a href="#today">Today’s page</a><a class="navbook" href="#book">Book</a></nav>
+  <div class="hero-in" id="top">
+    <div class="say">
+      <h1>What’s on your mind?</h1>
+      <p>Your kundli has twelve houses, and each one covers a part of life. Tap yours.</p>
+    </div>
+    <svg id="chart" viewBox="-6 -6 412 412" role="group" aria-label="Twelve houses of the kundli"></svg>
+    <div class="answer" aria-live="polite">
+      <h2 id="aT">Marriage</h2>
+      <p id="aP"></p>
+      <button type="button" id="aB" class="btn"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="today" class="today">
+  <div class="leafwrap">
+    <div class="pad" aria-hidden="true"></div>
+    <article class="leaf" id="leaf" aria-live="polite">
+      <div class="pin" aria-hidden="true"><i></i><i></i></div>
+      <p class="mon" id="lM"></p>
+      <p class="num" id="lN"></p>
+      <p class="day" id="lD"></p>
+      <dl><div><dt>Tithi</dt><dd id="lT"></dd></div><div><dt>Nakshatra</dt><dd id="lK"></dd></div><div><dt>Moon in</dt><dd id="lR"></dd></div></dl>
+    </article>
+  </div>
+  <div class="todaytext">
+    <h2>A fresh page every morning</h2>
+    <p>The tithi, nakshatra and moon sign, worked out for 6:30 am in India. No one has to update it.</p>
+    <div class="row"><button type="button" class="btn" id="tear">Tear to tomorrow</button><button type="button" class="btn line" id="share">Share this page</button></div>
+    <p class="note" id="shareNote" role="status"></p>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <h2>Book a reading with Ira</h2>
+  <form id="f" novalidate>
+    <fieldset><legend>Choose a session</legend><div id="sess" class="sess"></div></fieldset>
+    <fieldset><legend>Pick a time <span>(India time)</span></legend><div id="days" class="days"></div><div id="slots" class="slots"></div></fieldset>
+    <fieldset class="det"><legend>Your birth details</legend>
+      <label>Name<input id="n" autocomplete="name" maxlength="60" required></label>
+      <label>WhatsApp number<input id="w" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required></label>
+      <label>Date of birth<input id="d" type="date" min="1920-01-01" required></label>
+      <label>Time of birth<input id="t" type="time"></label>
+      <label class="wide">City of birth<input id="c" maxlength="60" required></label>
+      <label class="check wide"><input id="u" type="checkbox">I don’t know my birth time</label>
+    </fieldset>
+    <p id="err" class="err" role="alert"></p>
+    <div class="pay"><p id="sum"></p><button class="btn" id="go"></button></div>
+  </form>
+  <div id="done" class="done" tabindex="-1" hidden><h3>Your reading is booked</h3><p id="doneP"></p><p class="note">On a live site, Razorpay or UPI opens before this step, and both of you get a WhatsApp confirmation. This is a demo, so nothing was charged, sent or saved.</p><button type="button" class="btn line" id="again">Try another booking</button></div>
+</section>
+
+<section class="know">
+  <h2>Before you book</h2>
+  <details><summary>What if I don’t know my birth time?</summary><p>Book anyway. Ira starts with your moon chart and asks about past events to narrow the time down.</p></details>
+  <details><summary>Can I move my appointment?</summary><p>Yes, once, up to 12 hours before the call. Reply to your WhatsApp confirmation.</p></details>
+  <details><summary>Who sees my birth details?</summary><p>Only Ira. They are deleted 30 days after your reading, or sooner if you ask.</p></details>
+  <details><summary>Will Ira ask me to buy a gemstone or puja?</summary><p>No. The fee covers the reading and nothing is sold during the call.</p></details>
+</section>
+</main>
+<footer><p lang="hi" class="brand">बारह घर</p><p>Readings are for guidance and reflection. They don’t replace medical, legal or financial advice.</p><p>Demo site made by <a href="mailto:redraftstudio.hello@gmail.com">Redraft Studio</a>.</p></footer>
+<script src="app.js"></script>
+</body></html>
