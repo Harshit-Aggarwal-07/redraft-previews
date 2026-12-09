@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Surma, bridal makeup by Nayra (demo site)</title>
+<meta name="description" content="Demo booking site for a bridal makeup artist, made by Redraft Studio.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="bodoni-i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#plan">Skip to the planner</a>
+<p class="demo">Demo by Redraft Studio. Nayra is fictional; prices and free dates are samples, and nothing here is charged or sent.</p>
+
+<header class="top">
+  <nav aria-label="Main"><a class="brand" href="#plan">Surma</a><a href="#how">How it works</a><a href="#faq">Questions</a><a class="navbook" href="#hold">Hold a date</a></nav>
+  <div class="hero">
+    <h1>Tell me when you need to be <em>ready</em>.<br>I’ll tell you when to sit in the chair.</h1>
+    <p class="lede">Bridal and family makeup by Nayra, Delhi NCR, travelling for weddings. Add your functions below and the call sheet works itself out: when the team arrives, who sits when, and what it costs.</p>
+  </div>
+</header>
+
+<main>
+<section id="plan" class="plan" aria-labelledby="planH">
+  <div class="planner">
+    <h2 id="planH">Your functions</h2>
+    <ol id="rows" class="rows"></ol>
+    <div class="add">
+      <span id="addL">Add a function:</span>
+      <div id="adds" class="adds" role="group" aria-labelledby="addL"></div>
+    </div>
+  </div>
+
+  <article class="sheet" aria-labelledby="sheetH">
+    <header class="sheethead"><p class="kick">Call sheet</p><h2 id="sheetH">Nayra + 1 assistant</h2></header>
+    <div id="sheet"></div>
+    <div class="total" aria-live="polite"><p>Estimate</p><p id="total" class="amt"></p></div>
+    <p class="small" id="totalNote"></p>
+    <a class="btn" href="#hold" id="toHold">Hold these dates</a>
+  </article>
+</section>
+
+<section id="how" class="how">
+  <h2>How the times are worked out</h2>
+  <ol class="steps">
+    <li><b>Ready time.</b> When you need to walk out dressed: the baraat, the first photo, the stage.</li>
+    <li><b>Count back.</b> Bridal look with hair and draping: 2 h 30 min (airbrush 2 h 45 min). Light look: 1 h. 20 minutes are kept spare for jewellery and photos.</li>
+    <li><b>Family in parallel.</b> The assistant does family looks, 45 minutes each, while Nayra does yours, and finishes when you do.</li>
+    <li><b>Arrival.</b> The team arrives 20 minutes before the first chair to set up lights and kit.</li>
+  </ol>
+  <p class="small">Nayra sets these times and prices herself on the live site; they change in one place.</p>
+</section>
+
+<section id="hold" class="hold" aria-labelledby="holdH">
+  <h2 id="holdH">Hold your dates</h2>
+  <form id="f" novalidate>
+    <p class="recap" id="recap"></p>
+    <div class="fields">
+      <label>Your name<input id="n" autocomplete="name" maxlength="60" required></label>
+      <label>WhatsApp number<input id="w" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required></label>
+      <label class="wide">City of the wedding<input id="c" maxlength="60" required></label>
+    </div>
+    <label class="check"><input id="ok" type="checkbox" required><span>Nayra may keep my name, number, city and dates to plan these functions. They are deleted 60 days after the last function, or sooner if I ask.</span></label>
+    <p id="err" class="err" role="alert"></p>
+    <div class="pay"><p id="adv"></p><button class="btn" id="go">Hold dates</button></div>
+  </form>
+  <div id="done" class="done" tabindex="-1" hidden>
+    <h3>Your dates are held</h3>
+    <p>This is the message Nayra would get on WhatsApp:</p>
+    <pre id="msg" class="msg"></pre>
+    <p class="small">On a live site, a UPI or Razorpay payment for the advance opens before this step, and you get the same call sheet on WhatsApp. This is a demo, so nothing was charged, sent or saved.</p>
+    <button type="button" class="btn line" id="again">Plan again</button>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Before you book</h2>
+  <details><summary>Do I need a trial?</summary><p>It helps, especially for the wedding look. A trial costs ₹5,000 and is taken off the bridal fee if you book.</p></details>
+  <details><summary>What if a date shows as taken?</summary><p>Message anyway. Nayra sometimes sends a senior artist from her team, and she will tell you who before you pay.</p></details>
+  <details><summary>Can I change the times later?</summary><p>Yes, up to a week before. The call sheet is sent again with the new times.</p></details>
+  <details><summary>I have sensitive skin.</summary><p>Say so when you hold the date. A patch test can be done at the trial.</p></details>
+  <details><summary>Who sees my details?</summary><p>Only Nayra and her assistant. They are deleted 60 days after your last function, or sooner if you ask: reply “delete” to your WhatsApp confirmation and it is done the same day.</p></details>
+</section>
+</main>
+
+<footer><p class="brand">Surma</p><p>Prices on this page are samples. Travel outside Delhi NCR is quoted separately.</p><p>Demo site made by <a href="mailto:redraftstudio.hello@gmail.com">Redraft Studio</a>.</p></footer>
+<script src="app.js"></script>
+</body></html>
