@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Construction Cost Calculator: Estimate House Building Cost by Sq Ft Rate</title>
+<meta name="description" content="Enter built-up area, floors and your contractor's rate per sq ft to estimate house construction cost in rupees, with a contingency buffer and extra costs. No guessed rates.">
+<link rel="canonical" href="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/construction-cost-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Tools India">
+<meta property="og:title" content="Construction Cost Calculator: Estimate House Building Cost by Sq Ft Rate">
+<meta property="og:description" content="Enter built-up area, floors and your contractor's rate per sq ft to estimate house construction cost in rupees, with a contingency buffer and extra costs. No guessed rates.">
+<meta property="og:url" content="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/construction-cost-calculator/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f8f1e4">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Construction cost estimator","description":"Enter built-up area, floors and your contractor's rate per sq ft to estimate house construction cost in rupees, with a contingency buffer and extra costs. No guessed rates.","url":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/construction-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Redraft Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What rate per sq ft should I enter?","acceptedAnswer":{"@type":"Answer","text":"Use the rate in your contractor's written quote and note what it includes. We do not publish rates because we have no verified source for them. If your rate is per square metre, choose that in \"Rate is per\" instead of converting it yourself."}},{"@type":"Question","name":"Is built-up area the same as plot area?","acceptedAnswer":{"@type":"Answer","text":"No. The plot is the land. Built-up area is the covered floor area you will build, per floor. Use the plot area calculator for the land."}},{"@type":"Question","name":"What contingency should I keep?","acceptedAnswer":{"@type":"Answer","text":"There is no standard we can cite. Enter the buffer you and your contractor agree on; it is a percentage of the construction cost."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/"},{"@type":"ListItem","position":2,"name":"Construction Cost Calculator: Estimate House Building Cost by Sq Ft Rate","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/construction-cost-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../">Land Tools India<small>भारत के लिए ज़मीन के टूल</small></a>
+<nav class="main" aria-label="Main"><a href="../">Unit converter</a><a href="../bigha-to-square-feet/">Bigha by state</a><a href="../plot-area-calculator/">Plot area</a><a href="../carpet-built-up-super-built-up-area/">Carpet vs super area</a><a href="../construction-cost-calculator/" aria-current="page">Construction cost</a><a href="../sources/">Sources</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / Construction cost estimator</p>
+<h1>Construction cost estimator</h1><p class="lede">Multiply your built-up area by the rate in your contractor's quote, add a buffer and any extra costs, and see the total in rupees, lakh and crore.</p>
+<section class="card tool" data-tool="cost" aria-labelledby="cc-h">
+<h2 id="cc-h">Construction cost estimator</h2>
+<form class="grid" autocomplete="off">
+<div class="field"><label for="cc-area">Built-up area per floor</label><input id="cc-area" name="area" type="text" inputmode="decimal"></div>
+<div class="field"><label for="cc-aunit">Area unit</label><select id="cc-aunit" name="aunit"><option value="sqft" selected>Square feet</option><option value="sqm">Square metres</option><option value="sqyd">Gaj (square yards)</option></select></div>
+<div class="field"><label for="cc-floors">Number of floors (to be built)</label><input id="cc-floors" name="floors" type="text" inputmode="numeric" value="1"></div>
+<div class="field"><label for="cc-rate">Your rate (Rs)</label><input id="cc-rate" name="rate" type="text" inputmode="decimal" placeholder="from your contractor's quote"></div>
+<div class="field"><label for="cc-runit">Rate is per</label><select id="cc-runit" name="runit"><option value="sqft" selected>Square foot</option><option value="sqm">Square metre</option><option value="sqyd">Gaj (square yard)</option></select></div>
+<div class="field"><label for="cc-cont">Contingency buffer (%)</label><input id="cc-cont" name="cont" type="text" inputmode="decimal" value="0"></div>
+<div class="field"><label for="cc-other">Other costs you want to add (Rs)</label><input id="cc-other" name="other" type="text" inputmode="decimal" value="0"></div>
+<div class="full row"><button type="button" class="ghost" data-act="example">Fill example numbers</button><span class="hint">Example numbers only. We do not publish city-wise rates because we have not verified any.</span></div>
+</form>
+<div class="out" aria-live="polite"><div data-out="result"></div></div>
+</section>
+<h2>Why there is no default rate</h2><p>Construction rates per sq ft depend on city, specification, floors, contractor and the year. We could not verify a published source we trust for current rates, so this tool does not include one. Get written quotes from at least two or three contractors and enter the rate from each.</p>
+<h2>How the estimate is calculated</h2><p>Total built-up area = area per floor x number of floors. Construction cost = total built-up area x your rate. The area and the rate can be in different units (for example an area in sq ft and a rate per sq m); the calculator converts both to square feet first. The contingency buffer is a percentage of that cost, and any other costs you enter are added as they are. The total per sq ft is the grand total divided by total built-up area.</p>
+<h2>Costs people forget</h2><p>Many budgets leave out items that sit outside the per-sq-ft rate. Ask your contractor which of these are included in the rate and budget the rest separately:</p><ul><li>Design and drawings, structural design fees</li><li>Approvals, sanction fees and utility connections</li><li>Boundary wall, gate, sump and septic tank</li><li>Electrical fittings, plumbing fixtures, modular kitchen and wardrobes</li><li>Soil testing, site levelling and temporary rent while building</li><li>A contingency buffer for price changes and design changes</li></ul>
+<h2>Frequently asked questions</h2>
+<details><summary>What rate per sq ft should I enter?</summary><p>Use the rate in your contractor's written quote and note what it includes. We do not publish rates because we have no verified source for them. If your rate is per square metre, choose that in &quot;Rate is per&quot; instead of converting it yourself.</p></details>
+<details><summary>Is built-up area the same as plot area?</summary><p>No. The plot is the land. Built-up area is the covered floor area you will build, per floor. Use the plot area calculator for the land.</p></details>
+<details><summary>What contingency should I keep?</summary><p>There is no standard we can cite. Enter the buffer you and your contractor agree on; it is a percentage of the construction cost.</p></details>
+<aside class="note"><h2>About these numbers</h2><p>All figures are simple arithmetic on the numbers you enter. This is a budgeting aid, not a quotation or valuation.</p></aside>
+<h2>Related</h2><ul><li><a href="../plot-area-calculator/">Plot area calculator</a></li><li><a href="../carpet-built-up-super-built-up-area/">Carpet vs built-up vs super built-up area</a></li><li><a href="../square-feet-to-gaj/">Square feet to gaj</a></li><li><a href="../ra-bill-calculator/">RA bill calculator for contractors</a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>Free tool by Redraft Studio.</strong> No sign-up, no ads, no trackers. Your inputs stay in your browser.</p>
+<p>Disclaimer: land unit values vary by state, district and even village, and most figures here come from published secondary sources that sometimes disagree; only some are confirmed by an official document (see <a href="../sources/">sources</a>). Results are for general information only, not legal, valuation or financial advice. Confirm the area with your registry, jamabandi or khatauni and the local patwari or tehsil office before any transaction.</p>
+<p>Values last reviewed 2026-12-10. <a href="../about/">About</a> · <a href="../privacy/">Privacy</a> · <a href="../sources/">Sources and corrections</a></p>
+</div></footer>
+<script src="../assets/data.js"></script>
+<script src="../assets/convert.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

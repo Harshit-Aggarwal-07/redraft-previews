@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>RA Bill Calculator: Net Payable After GST, Retention and Advance Recovery</title>
+<meta name="description" content="Free running account (RA) bill calculator for Indian contractors: enter the bill value, GST, retention and mobilisation advance to get the net payable in rupees. No sign-up.">
+<link rel="canonical" href="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/ra-bill-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Tools India">
+<meta property="og:title" content="RA Bill Calculator: Net Payable After GST, Retention and Advance Recovery">
+<meta property="og:description" content="Free running account (RA) bill calculator for Indian contractors: enter the bill value, GST, retention and mobilisation advance to get the net payable in rupees. No sign-up.">
+<meta property="og:url" content="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/ra-bill-calculator/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f8f1e4">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RA Bill Calculator: net payable after GST, retention and advance recovery","description":"Free running account (RA) bill calculator for Indian contractors: enter the bill value, GST, retention and mobilisation advance to get the net payable in rupees. No sign-up.","url":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/ra-bill-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Redraft Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an RA bill?","acceptedAnswer":{"@type":"Answer","text":"A running account bill is an interim bill a contractor raises for work done so far, before the final bill. Each RA bill covers the work done since the last one."}},{"@type":"Question","name":"Is retention calculated on the amount with GST?","acceptedAnswer":{"@type":"Answer","text":"In this calculator retention is taken on the bill value before GST. If your contract says otherwise, follow your contract."}},{"@type":"Question","name":"Which GST rate should I use?","acceptedAnswer":{"@type":"Answer","text":"We do not suggest one. GST on construction depends on the type of contract and work, so confirm the rate with your CA."}},{"@type":"Question","name":"Does this include TDS?","acceptedAnswer":{"@type":"Answer","text":"No. This calculator covers GST, retention and advance recovery only."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/"},{"@type":"ListItem","position":2,"name":"RA Bill Calculator: Net Payable After GST, Retention and Advance Recovery","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/ra-bill-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../">Land Tools India<small>भारत के लिए ज़मीन के टूल</small></a>
+<nav class="main" aria-label="Main"><a href="../">Unit converter</a><a href="../bigha-to-square-feet/">Bigha by state</a><a href="../plot-area-calculator/">Plot area</a><a href="../carpet-built-up-super-built-up-area/">Carpet vs super area</a><a href="../construction-cost-calculator/">Construction cost</a><a href="../sources/">Sources</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / RA Bill Calculator: net payable after GST, retention and advance recovery</p>
+<h1>RA Bill Calculator: net payable after GST, retention and advance recovery</h1><p class="lede">Enter the value of work in this running bill and the percentages from your contract. The calculator adds GST, deducts retention and recovers the mobilisation advance, and shows what should be paid this time.</p>
+<section class="card tool" data-tool="ra" aria-labelledby="ra-h">
+<h2 id="ra-h">RA bill net payable calculator</h2>
+<form class="grid" autocomplete="off">
+<div class="field full"><label for="ra-value">Value of work in this bill (Rs, before GST)</label><input id="ra-value" name="value" type="text" inputmode="decimal"></div>
+<div class="field"><label for="ra-gst">Your GST rate (%), confirm with your CA</label><input id="ra-gst" name="gst" type="text" inputmode="decimal" placeholder="18"></div>
+<div class="field"><label for="ra-ret">Retention (%)</label><input id="ra-ret" name="ret" type="text" inputmode="decimal" value="5"></div>
+<div class="field"><label for="ra-adv">Mobilisation advance, total (Rs)</label><input id="ra-adv" name="adv" type="text" inputmode="decimal" value="0"></div>
+<div class="field"><label for="ra-advrec">Advance already recovered in earlier bills (Rs)</label><input id="ra-advrec" name="advrec" type="text" inputmode="decimal" value="0"></div>
+<div class="field"><label for="ra-recpct">Advance recovery per bill (% of bill value)</label><input id="ra-recpct" name="recpct" type="text" inputmode="decimal" value="10"></div>
+<div class="full row"><button type="button" class="ghost" data-act="example">Fill example numbers</button><span class="hint">Use the percentages written in your contract. The defaults are only starting points.</span></div>
+</form>
+<div class="out" aria-live="polite"><div data-out="result"></div></div>
+</section>
+<h2>How the net payable is worked out</h2><p>GST = bill value x your GST rate. Retention = bill value x retention %, on the value before GST. Advance recovery = bill value x recovery %, but never more than the advance still left to recover. Net payable = bill value + GST - retention - advance recovery. Every amount is rounded to whole rupees.</p>
+<h2>Worked example</h2><p>A bill for Rs 7,70,800 of work, with GST at 18%, retention at 5%, and a Rs 2,00,000 advance of which Rs 1,06,140 is already recovered, at 10% recovery per bill: GST Rs 1,38,744, retention Rs 38,540, advance recovery Rs 77,080, so the net payable is Rs 7,93,924.</p><p>If Rs 1,83,220 of the advance had already been recovered, only Rs 16,780 would be left, so recovery stops at Rs 16,780 instead of Rs 77,080.</p>
+<h2>Check these against your contract</h2><p>The retention percentage, when retention is released, the advance recovery rate and any other deductions (such as TDS, or security deposit held separately) are set by your contract, not by this tool. Add only what your contract says.</p><p>Some contracts already include GST in the quoted rates. For example, an IIT Delhi works tender of January 2026 on CPWD conditions says the quoted rates shall be inclusive of GST. If your contract says that, enter 0% GST here so it is not added twice.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is an RA bill?</summary><p>A running account bill is an interim bill a contractor raises for work done so far, before the final bill. Each RA bill covers the work done since the last one.</p></details>
+<details><summary>Is retention calculated on the amount with GST?</summary><p>In this calculator retention is taken on the bill value before GST. If your contract says otherwise, follow your contract.</p></details>
+<details><summary>Which GST rate should I use?</summary><p>We do not suggest one. GST on construction depends on the type of contract and work, so confirm the rate with your CA.</p></details>
+<details><summary>Does this include TDS?</summary><p>No. This calculator covers GST, retention and advance recovery only.</p></details>
+<aside class="note"><h2>About these numbers</h2><p>All figures are simple arithmetic on the numbers you enter. Not tax advice: GST rules for construction depend on the contract type.</p><p class="src">Sources: <a href="https://home.iitd.ac.in/public/storage/tenders_archives/NIT_1767612557.pdf" rel="noopener noreferrer">IIT Delhi NIT, January 2026 (CPWD conditions), special conditions 5 and 25 on GST</a></p></aside>
+<h2>Related</h2><ul><li><a href="../construction-cost-calculator/">Construction cost estimator</a></li><li><a href="../plot-area-calculator/">Plot area calculator</a></li><li><a href="../carpet-built-up-super-built-up-area/">Carpet vs built-up vs super built-up area</a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>Free tool by Redraft Studio.</strong> No sign-up, no ads, no trackers. Your inputs stay in your browser.</p>
+<p>Disclaimer: land unit values vary by state, district and even village, and most figures here come from published secondary sources that sometimes disagree; only some are confirmed by an official document (see <a href="../sources/">sources</a>). Results are for general information only, not legal, valuation or financial advice. Confirm the area with your registry, jamabandi or khatauni and the local patwari or tehsil office before any transaction.</p>
+<p>Values last reviewed 2026-12-10. <a href="../about/">About</a> · <a href="../privacy/">Privacy</a> · <a href="../sources/">Sources and corrections</a></p>
+</div></footer>
+<script src="../assets/data.js"></script>
+<script src="../assets/convert.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Plot Area Calculator: Length x Width to Sq Ft, Gaj, Kanal, Bigha</title>
+<meta name="description" content="Enter plot length and width in feet, metres or yards and get the area in sq ft, gaj, sq m, acre, kanal, marla and your state's bigha. Also triangle and trapezoid plots.">
+<link rel="canonical" href="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/plot-area-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Tools India">
+<meta property="og:title" content="Plot Area Calculator: Length x Width to Sq Ft, Gaj, Kanal, Bigha">
+<meta property="og:description" content="Enter plot length and width in feet, metres or yards and get the area in sq ft, gaj, sq m, acre, kanal, marla and your state's bigha. Also triangle and trapezoid plots.">
+<meta property="og:url" content="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/plot-area-calculator/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f8f1e4">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Plot area calculator","description":"Enter plot length and width in feet, metres or yards and get the area in sq ft, gaj, sq m, acre, kanal, marla and your state's bigha. Also triangle and trapezoid plots.","url":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/plot-area-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Redraft Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert a 30x40 plot to gaj?","acceptedAnswer":{"@type":"Answer","text":"30 x 40 = 1,200 sq ft. Divide by 9 to get 133.33 gaj."}},{"@type":"Question","name":"Does the calculator use the area on my deed?","acceptedAnswer":{"@type":"Answer","text":"No. It only does geometry from the sides you enter. If the deed area and your measurement differ, the deed and the local revenue record decide."}},{"@type":"Question","name":"Why does the bigha result change when I pick a state?","acceptedAnswer":{"@type":"Answer","text":"A bigha is a different size in different states, so the calculator needs a state (and sometimes a variant) to convert into it."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/"},{"@type":"ListItem","position":2,"name":"Plot Area Calculator: Length x Width to Sq Ft, Gaj, Kanal, Bigha","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/plot-area-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../">Land Tools India<small>भारत के लिए ज़मीन के टूल</small></a>
+<nav class="main" aria-label="Main"><a href="../">Unit converter</a><a href="../bigha-to-square-feet/">Bigha by state</a><a href="../plot-area-calculator/" aria-current="page">Plot area</a><a href="../carpet-built-up-super-built-up-area/">Carpet vs super area</a><a href="../construction-cost-calculator/">Construction cost</a><a href="../sources/">Sources</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / Plot area calculator</p>
+<h1>Plot area calculator</h1><p class="lede">Type the sides of your plot and read the area in sq ft, gaj, square metres, acres and local units. Pick a state to see bigha, biswa, katha or nali as well.</p>
+<section class="card tool" data-tool="plot" aria-labelledby="plot-h">
+<h2 id="plot-h">Plot area calculator</h2>
+<form class="grid" autocomplete="off">
+<div class="field"><label for="plot-shape">Plot shape</label><select id="plot-shape" name="shape"><option value="rect" selected>Rectangle (length x width)</option><option value="triangle">Triangle (base, height)</option><option value="trapezoid">Trapezoid (two parallel sides + distance between)</option></select></div>
+<div class="field"><label for="plot-lunit">Measured in</label><select id="plot-lunit" name="lunit"><option value="ft" selected>Feet</option><option value="m">Metres</option><option value="yd">Yards (3 ft each, gaj as length)</option></select></div>
+<div class="field"><label for="plot-a" data-lab="a">Length</label><input id="plot-a" name="a" type="text" inputmode="decimal" placeholder="e.g. 40"></div>
+<div class="field"><label for="plot-b" data-lab="b">Width</label><input id="plot-b" name="b" type="text" inputmode="decimal" placeholder="e.g. 30"></div>
+<div class="field" data-row="c" hidden><label for="plot-c">Distance between the parallel sides</label><input id="plot-c" name="c" type="text" inputmode="decimal"></div>
+<div class="field"><label for="plot-state">State (for bigha, biswa, katha)</label><select id="plot-state" name="state"><option value="" selected>Standard units only (no state)</option><option value="uttar-pradesh">Uttar Pradesh (उत्तर प्रदेश)</option><option value="bihar">Bihar (बिहार)</option><option value="jharkhand">Jharkhand (झारखंड)</option><option value="rajasthan">Rajasthan (राजस्थान)</option><option value="haryana">Haryana (हरियाणा)</option><option value="punjab">Punjab (पंजाब)</option><option value="himachal-pradesh">Himachal Pradesh (हिमाचल प्रदेश)</option><option value="uttarakhand">Uttarakhand (उत्तराखंड)</option><option value="madhya-pradesh">Madhya Pradesh (मध्य प्रदेश)</option><option value="gujarat">Gujarat (गुजरात)</option><option value="assam">Assam (असम)</option><option value="west-bengal">West Bengal (पश्चिम बंगाल)</option></select></div>
+<div class="field"><label for="plot-variant">Which local value?</label><select id="plot-variant" name="variant"><option value="">Not needed (standard units only)</option></select></div>
+</form>
+<div class="out" aria-live="polite">
+<p class="headline" data-out="headline">Enter all the measurements to see the area.</p>
+<div data-out="notice"></div>
+<div data-out="table" class="tablewrap"></div>
+</div>
+</section>
+<h2>How the area is worked out</h2><p>A rectangular plot is length times width. A triangular plot is half of base times perpendicular height. For a trapezoid (two parallel sides with a gap between them) the area is the average of the two parallel sides times the distance between them.</p><p>The calculator converts everything to square feet first, then to the other units. Metres are converted with 1 m = 3.28084 ft (from 1 ft = 0.3048 m) and a yard is 3 ft.</p>
+<h2>Irregular plots</h2><p>If your plot has four unequal sides and no parallel pair, split it into triangles or rectangles, measure each one, and add the results. For a legal boundary, only a survey by a licensed surveyor or the area printed in your deed counts. A tape-measure estimate is good for budgeting, not for registration.</p>
+<h2>Example</h2><p>A 30 ft by 40 ft plot is 1,200 sq ft, which is 133.33 gaj. A 20 ft by 50 ft plot has the same 1,000 sq ft area as a 25 ft by 40 ft plot, so always compare plots by area, not by one side.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>How do I convert a 30x40 plot to gaj?</summary><p>30 x 40 = 1,200 sq ft. Divide by 9 to get 133.33 gaj.</p></details>
+<details><summary>Does the calculator use the area on my deed?</summary><p>No. It only does geometry from the sides you enter. If the deed area and your measurement differ, the deed and the local revenue record decide.</p></details>
+<details><summary>Why does the bigha result change when I pick a state?</summary><p>A bigha is a different size in different states, so the calculator needs a state (and sometimes a variant) to convert into it.</p></details>
+<aside class="note"><h2>About these numbers</h2><p>Fixed units (sq ft, gaj, sq m, acre, hectare) follow standard definitions. Local units (bigha, biswa, katha, nali) come from the sourced table on the sources page and vary by district; confirm locally.</p></aside>
+<h2>Related</h2><ul><li><a href="../gaj-to-square-feet/">Gaj to square feet</a></li><li><a href="../square-feet-to-gaj/">Square feet to gaj</a></li><li><a href="../bigha-to-square-feet/">Bigha to square feet, state by state</a></li><li><a href="../construction-cost-calculator/">Construction cost estimator</a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>Free tool by Redraft Studio.</strong> No sign-up, no ads, no trackers. Your inputs stay in your browser.</p>
+<p>Disclaimer: land unit values vary by state, district and even village, and most figures here come from published secondary sources that sometimes disagree; only some are confirmed by an official document (see <a href="../sources/">sources</a>). Results are for general information only, not legal, valuation or financial advice. Confirm the area with your registry, jamabandi or khatauni and the local patwari or tehsil office before any transaction.</p>
+<p>Values last reviewed 2026-12-10. <a href="../about/">About</a> · <a href="../privacy/">Privacy</a> · <a href="../sources/">Sources and corrections</a></p>
+</div></footer>
+<script src="../assets/data.js"></script>
+<script src="../assets/convert.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

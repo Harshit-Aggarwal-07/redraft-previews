@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Carpet vs Built-up vs Super Built-up Area: Calculator and Explainer</title>
+<meta name="description" content="What carpet, built-up and super built-up area mean, how loading percentage works, and a calculator to find super area, carpet area or the real price per carpet sq ft.">
+<link rel="canonical" href="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/carpet-built-up-super-built-up-area/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Land Tools India">
+<meta property="og:title" content="Carpet vs Built-up vs Super Built-up Area: Calculator and Explainer">
+<meta property="og:description" content="What carpet, built-up and super built-up area mean, how loading percentage works, and a calculator to find super area, carpet area or the real price per carpet sq ft.">
+<meta property="og:url" content="https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/carpet-built-up-super-built-up-area/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f8f1e4">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Carpet vs built-up vs super built-up area","description":"What carpet, built-up and super built-up area mean, how loading percentage works, and a calculator to find super area, carpet area or the real price per carpet sq ft.","url":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/carpet-built-up-super-built-up-area/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"Redraft Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is loading percentage in real estate?","acceptedAnswer":{"@type":"Answer","text":"It is the extra area added to carpet area to reach the area you are charged for. It can be quoted on the carpet area or on the super built-up area, which gives different percentages for the same flat."}},{"@type":"Question","name":"How do I find carpet area from super built-up area?","acceptedAnswer":{"@type":"Answer","text":"If loading is measured on carpet area, divide super area by (1 + loading). If it is measured on super area, multiply super area by (1 - loading). Use the second mode of the calculator."}},{"@type":"Question","name":"Is there a standard loading percentage?","acceptedAnswer":{"@type":"Answer","text":"We did not find a verified standard figure, so the calculator makes no assumption. Use the number in your builder's agreement."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/"},{"@type":"ListItem","position":2,"name":"Carpet vs Built-up vs Super Built-up Area: Calculator and Explainer","item":"https://harshit-aggarwal-07.github.io/redraft-previews/land-tools/carpet-built-up-super-built-up-area/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../">Land Tools India<small>भारत के लिए ज़मीन के टूल</small></a>
+<nav class="main" aria-label="Main"><a href="../">Unit converter</a><a href="../bigha-to-square-feet/">Bigha by state</a><a href="../plot-area-calculator/">Plot area</a><a href="../carpet-built-up-super-built-up-area/" aria-current="page">Carpet vs super area</a><a href="../construction-cost-calculator/">Construction cost</a><a href="../sources/">Sources</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / Carpet vs built-up vs super built-up area</p>
+<h1>Carpet vs built-up vs super built-up area</h1><p class="lede">Flats are sold on an area figure that includes more than the floor you can use. This explainer and calculator show how much extra you are paying for, and your effective price per carpet sq ft.</p>
+<section class="card tool" data-tool="carpet" aria-labelledby="cs-h">
+<h2 id="cs-h">Carpet, built-up and super built-up area calculator</h2>
+<form class="grid" autocomplete="off">
+<div class="field full"><label for="cs-mode">What do you want to work out?</label><select id="cs-mode" name="mode"><option value="fromCarpet" selected>I know the carpet area and the loading: find super built-up area</option><option value="fromSuper">I know the super built-up area and the loading: find carpet area</option><option value="both">I know both areas: find the loading</option></select></div>
+<div class="field" data-row="carpet"><label for="cs-carpet">Carpet area (sq ft)</label><input id="cs-carpet" name="carpet" type="text" inputmode="decimal"></div>
+<div class="field" data-row="super" hidden><label for="cs-super">Super built-up area (sq ft)</label><input id="cs-super" name="super" type="text" inputmode="decimal"></div>
+<div class="field" data-row="loading"><label for="cs-loading">Loading (%)</label><input id="cs-loading" name="loading" type="text" inputmode="decimal"></div>
+<div class="field"><label for="cs-basis">Loading is measured on</label><select id="cs-basis" name="basis"><option value="carpet" selected>Carpet area (super = carpet x (1 + loading))</option><option value="super">Super built-up area (loading = extra / super)</option></select></div>
+<div class="field"><label for="cs-price">Price per sq ft on super area, Rs (optional)</label><input id="cs-price" name="price" type="text" inputmode="decimal"></div>
+<div class="full row"><button type="button" class="ghost" data-act="example">Fill example numbers</button><span class="hint">Example numbers only: they are not typical values.</span></div>
+</form>
+<div class="out" aria-live="polite"><div data-out="result"></div></div>
+</section>
+<h2>The three terms in plain words</h2><p>These are descriptions in common industry use, not a legal text. Your sale agreement and your state RERA rules decide what your builder actually means, and we have not reproduced the legal definition here.</p><ul><li>Carpet area: the floor area inside the flat where you could lay a carpet, generally excluding the thickness of the outer walls.</li><li>Built-up area: carpet area plus wall thickness and often the balcony or other attached spaces. What is counted varies, so ask.</li><li>Super built-up (saleable) area: built-up area plus a share of common areas such as lobby, staircase, lift and amenities.</li></ul>
+<h2>What &quot;loading&quot; means</h2><p>Loading is the extra area between the carpet area and the area you pay for. Builders may express it two ways: as a percentage of the carpet area, or as a percentage of the super built-up area. The same flat gives different percentages under each, so the calculator lets you choose and shows both.</p><p>For example, a 1,000 sq ft carpet area with 30% loading on carpet is 1,300 sq ft of super area. If the same 1,300 sq ft is described as loading on the super area, the extra 300 sq ft is 23.08% of 1,300. (Example numbers only, not typical values.)</p>
+<h2>Why price per carpet sq ft is the fair comparison</h2><p>Two flats at the same price per super sq ft can give very different usable space if their loading differs. Enter the price per super sq ft and the calculator shows what you pay per carpet sq ft. Compare that number between projects.</p>
+<h2>Questions to ask the builder</h2><p>Ask for the carpet area in writing, how the loading is calculated and on what base, what is counted in built-up area, and which area the per-sq-ft price applies to. Get these in the agreement, not only in the brochure.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is loading percentage in real estate?</summary><p>It is the extra area added to carpet area to reach the area you are charged for. It can be quoted on the carpet area or on the super built-up area, which gives different percentages for the same flat.</p></details>
+<details><summary>How do I find carpet area from super built-up area?</summary><p>If loading is measured on carpet area, divide super area by (1 + loading). If it is measured on super area, multiply super area by (1 - loading). Use the second mode of the calculator.</p></details>
+<details><summary>Is there a standard loading percentage?</summary><p>We did not find a verified standard figure, so the calculator makes no assumption. Use the number in your builder's agreement.</p></details>
+<aside class="note"><h2>About these numbers</h2><p>No typical loading percentages or price rates are assumed. Definitions above are general descriptions; they were not checked against the RERA Act text in this build, so rely on your agreement and state rules.</p></aside>
+<h2>Related</h2><ul><li><a href="../construction-cost-calculator/">Construction cost estimator</a></li><li><a href="../square-feet-to-gaj/">Square feet to gaj</a></li><li><a href="../plot-area-calculator/">Plot area calculator</a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>Free tool by Redraft Studio.</strong> No sign-up, no ads, no trackers. Your inputs stay in your browser.</p>
+<p>Disclaimer: land unit values vary by state, district and even village, and most figures here come from published secondary sources that sometimes disagree; only some are confirmed by an official document (see <a href="../sources/">sources</a>). Results are for general information only, not legal, valuation or financial advice. Confirm the area with your registry, jamabandi or khatauni and the local patwari or tehsil office before any transaction.</p>
+<p>Values last reviewed 2026-12-10. <a href="../about/">About</a> · <a href="../privacy/">Privacy</a> · <a href="../sources/">Sources and corrections</a></p>
+</div></footer>
+<script src="../assets/data.js"></script>
+<script src="../assets/convert.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
