@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Kestrel Plumbing and Electrical, Leeds (demo site)</title>
+<meta name="description" content="Demo site for a plumber and electrician, made by Redraft Studio. The business is fictional.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#quote">Skip to the quote checklist</a>
+<p class="demo">Demo by Redraft Studio — fictional business. The phone number and email are fake examples and nothing is sent to us.</p>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="brand">KESTREL <span>Plumbing &amp; Electrical</span></p>
+    <h1>Leaks, lights and fuse boards, sorted.</h1>
+    <p class="lead">Local plumbers and electricians in Leeds and Wakefield. Tick what you need and we will write your quote request for you.</p>
+    <p class="actions"><a class="btn" href="#quote">Get a quote</a><a class="btn alt" href="#emergency">Emergency?</a></p>
+  </div>
+</header>
+<div class="hazard" aria-hidden="true"></div>
+
+<main>
+<section id="emergency" class="wrap emergency">
+  <h2>Emergency callout</h2>
+  <p>Burst pipe, no power or water coming through a ceiling? Call now: <a class="tel" href="tel:+447700900123">07700 900123</a> <span class="fake">(fake demo number)</span></p>
+  <ul>
+    <li><b>Water:</b> turn off the stopcock if you can do it safely.</li>
+    <li><b>Smell gas?</b> Do not call us first. Open windows, do not touch switches, and call the National Gas Emergency Service on 0800 111 999.</li>
+    <li><b>Fire or someone hurt:</b> call 999.</li>
+  </ul>
+  <p class="small">Callout hours and fees here are samples. A real build shows your own.</p>
+</section>
+
+<section id="area" class="wrap">
+  <h2>Do we cover you?</h2>
+  <form id="areaForm" novalidate>
+    <label for="pc">Your postcode</label>
+    <div class="inline">
+      <input id="pc" type="text" autocomplete="postal-code" maxlength="9" placeholder="e.g. LS12 4AB">
+      <button type="submit" class="btn">Check</button>
+    </div>
+  </form>
+  <p id="pcOut" class="out" aria-live="polite"></p>
+  <p class="small">Sample area: Leeds (LS1 to LS19) and Wakefield (WF1 to WF4).</p>
+</section>
+
+<section id="quote" class="wrap quote">
+  <h2>Get a quote</h2>
+  <p>Tick what you need. The message below writes itself. Check it, then send it by email or text.</p>
+  <form id="q" novalidate>
+    <div class="cols">
+      <fieldset><legend>Plumbing</legend><div id="listP"></div></fieldset>
+      <fieldset><legend>Electrical</legend><div id="listE"></div></fieldset>
+    </div>
+    <div class="cols">
+      <label>Home type
+        <select id="prop"><option>House</option><option>Flat</option><option>Rented home (landlord)</option><option>Shop or office</option></select>
+      </label>
+      <label>How soon
+        <select id="when"><option>Flexible</option><option>This week</option><option>Today or tomorrow</option></select>
+      </label>
+    </div>
+    <div class="cols">
+      <label>Name<input id="nm" type="text" autocomplete="name" maxlength="60"></label>
+      <label>Postcode<input id="qpc" type="text" autocomplete="postal-code" maxlength="9"></label>
+    </div>
+    <label>Anything else we should know?<textarea id="more" rows="3" maxlength="400" placeholder="e.g. leak under the kitchen sink since Monday"></textarea></label>
+  </form>
+  <h3>Your message</h3>
+  <textarea id="msg" class="msg" rows="9" readonly aria-label="Your quote request message"></textarea>
+  <p id="warn" class="warn" aria-live="polite"></p>
+  <p class="actions">
+    <a id="mail" class="btn" href="#quote">Email this</a>
+    <a id="sms" class="btn alt" href="#quote">Text this</a>
+    <button id="copy" type="button" class="btn ghost">Copy</button>
+  </p>
+  <p class="small">Email and text open in your own mail or messages app. You press send. We do not store what you type here.</p>
+</section>
+
+<section class="wrap trust">
+  <h2>What a real page would show here</h2>
+  <ul>
+    <li>Your registration numbers (for example Gas Safe or an electrical scheme) with a link to check them.</li>
+    <li>Your insurance, opening hours and the real area you cover.</li>
+    <li>Photos of your own work, with the customer's OK.</li>
+  </ul>
+  <p class="small">Nothing here is a real credential. This demo does not claim any.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Demo by Redraft Studio — fictional business. <a href="../../studio/">About Redraft Studio</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

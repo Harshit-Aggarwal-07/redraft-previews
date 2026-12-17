@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Neem Court Dental and Physio Clinic (demo site)</title>
+<meta name="description" content="Demo site for a dental and physiotherapy clinic, made by Redraft Studio. The business is fictional.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#choose">Skip to booking</a>
+<p class="demo">Demo by Redraft Studio — fictional business. The phone number is fake and nothing is sent to us.</p>
+
+<header class="hero">
+  <nav aria-label="Main"><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-6 0-10 4-10 9 0 4 2 6 3 10 .6 2 1.4 5 3 5s1.4-4 4-4 2.4 4 4 4 2.4-3 3-5c1-4 3-6 3-10 0-5-4-9-10-9z" fill="#fff"/></svg>Neem Court</a><a href="#choose">Book</a><a href="#hours">Hours</a></nav>
+  <div class="hero-in" id="top">
+    <p class="tag">Dental care and physiotherapy, under one roof</p>
+    <h1>Tell us what hurts. We will tell you who to see.</h1>
+    <p>Pick the problem below. We will suggest the right visit and open a WhatsApp message for you, already written.</p>
+    <a class="btn" href="#choose">Choose my visit</a>
+  </div>
+</header>
+
+<main>
+<section id="choose" class="tool">
+  <h2>Which visit do I need?</h2>
+  <form id="f" novalidate>
+    <fieldset>
+      <legend>1. What is the problem?</legend>
+      <div class="opts" id="problems"></div>
+    </fieldset>
+    <div id="result" class="result" aria-live="polite" hidden>
+      <p class="rt" id="rTitle"></p>
+      <p id="rText"></p>
+    </div>
+    <fieldset>
+      <legend>2. When suits you?</legend>
+      <div class="row">
+        <label>Day<select id="day"></select></label>
+        <label>Time<select id="slot"></select></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>3. Your name</legend>
+      <label class="vh" for="name">Your name</label>
+      <input id="name" type="text" autocomplete="name" maxlength="60" placeholder="Name for the booking">
+    </fieldset>
+    <a id="wa" class="btn wa" href="#choose" aria-disabled="true">Choose a problem first</a>
+    <p class="note">This opens WhatsApp with a message for you to read and send. The clinic confirms your slot by reply. We do not store what you type here.</p>
+  </form>
+</section>
+
+<section class="two">
+  <div>
+    <h2>Dental</h2>
+    <ul class="tick"><li>Check-up and cleaning</li><li>Fillings and root canal</li><li>Braces and aligner consults</li><li>Children's dentistry</li></ul>
+  </div>
+  <div>
+    <h2>Physio</h2>
+    <ul class="tick"><li>Back and neck pain</li><li>Knee and shoulder problems</li><li>Rehab after a fracture or surgery</li><li>Posture for desk workers</li></ul>
+  </div>
+</section>
+
+<section id="hours" class="hours">
+  <h2>Hours and place</h2>
+  <dl>
+    <dt>Monday to Saturday</dt><dd>9:30 am to 1:30 pm, 5:00 pm to 8:00 pm</dd>
+    <dt>Sunday</dt><dd>Closed</dd>
+    <dt>Where</dt><dd>2nd floor, Neem Court, Sample Road, Indore (sample address)</dd>
+    <dt>WhatsApp</dt><dd>+91 00000 00000 (fake demo number)</dd>
+  </dl>
+</section>
+</main>
+<footer>
+  <p>This page gives general guidance only. It is not a diagnosis, and the doctor decides after examining you. In an emergency, go to the nearest hospital. Hours, address and services here are samples for the demo.</p>
+  <p>Demo by Redraft Studio — fictional business. <a href="../../studio/">About Redraft Studio</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

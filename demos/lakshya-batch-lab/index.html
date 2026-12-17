@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Lakshya Batch Lab, JEE and NEET coaching (demo site)</title>
+<meta name="description" content="Demo site for a JEE and NEET coaching centre, made by Redraft Studio. The business is fictional.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#finder">Skip to batch finder</a>
+<p class="demo">Demo by Redraft Studio — fictional business. Fees, timings and the phone number are samples. Nothing is sent to us.</p>
+<header>
+  <p class="brand">LAKSHYA<br>BATCH LAB</p>
+  <h1>Find your batch in 10 seconds.</h1>
+  <p class="sub">JEE and NEET coaching for Class 11, Class 12 and droppers. Pick yours, see the timings and fee, and ask for a free demo class on WhatsApp.</p>
+  <a class="btn" href="#finder">Find my batch</a>
+</header>
+
+<main>
+<section id="finder">
+  <h2>1. Find my batch</h2>
+  <div class="filters">
+    <fieldset><legend>Exam</legend><div class="seg" id="fExam"></div></fieldset>
+    <fieldset><legend>Class</legend><div class="seg" id="fCls"></div></fieldset>
+    <fieldset><legend>Shift</legend><div class="seg" id="fShift"></div></fieldset>
+  </div>
+  <p id="count" class="count" aria-live="polite"></p>
+  <table id="batches">
+    <caption class="vh">Batches matching your choices</caption>
+    <thead><tr><th scope="col">Batch</th><th scope="col">Days</th><th scope="col">Time</th><th scope="col">Fee per year</th><th scope="col"><span class="vh">Action</span></th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="none" class="none" hidden>No batch matches all three choices. Clear one choice, or ask us on WhatsApp.</p>
+</section>
+
+<section id="fees">
+  <h2>Fees at a glance</h2>
+  <table class="fees">
+    <caption class="vh">Sample fee table</caption>
+    <thead><tr><th scope="col">Group</th><th scope="col">Per year</th><th scope="col">How to pay</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Class 11</th><td>&#8377;60,000</td><td>In 1 or 3 parts</td></tr>
+      <tr><th scope="row">Class 12</th><td>&#8377;65,000</td><td>In 1 or 3 parts</td></tr>
+      <tr><th scope="row">Dropper</th><td>&#8377;85,000</td><td>In 1 or 3 parts</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Sample fees for the demo. A real build uses the centre's own fees. We do not promise ranks or selections, and neither should a coaching centre.</p>
+</section>
+
+<section id="demo-class">
+  <h2>2. Ask for a free demo class</h2>
+  <form id="f" novalidate>
+    <label for="batch">Batch</label>
+    <select id="batch"></select>
+    <label for="who">Student's name</label>
+    <input id="who" type="text" maxlength="60" autocomplete="off" placeholder="Name">
+    <label for="who2">Parent or student phone (optional)</label>
+    <input id="who2" type="text" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="Only if you want a call back">
+    <a id="wa" class="btn wa" href="#demo-class" target="_blank" rel="noopener noreferrer">Open WhatsApp with my request</a>
+    <p class="small">This opens WhatsApp with a message you can read and edit before sending. We do not store what you type here.</p>
+  </form>
+</section>
+
+<section id="place">
+  <h2>Where and when</h2>
+  <p>Sample Marg, near the Metro station, Jaipur (sample address). Front desk open Monday to Saturday, 9:00 am to 7:00 pm. WhatsApp: +91 00000 00000 (fake demo number).</p>
+</section>
+</main>
+<footer>
+  <p>Demo by Redraft Studio — fictional business. <a href="../../studio/">About Redraft Studio</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
